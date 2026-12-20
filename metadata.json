@@ -1,0 +1,7 @@
+{
+  "uuid": "uptime-plot@yegekucuk",
+  "name": "Uptime Plot",
+  "description": "Minimal weekly stacked bar plot of awake and sleep time from journalctl.",
+  "shell-version": ["46"],
+  "version": 1
+}
