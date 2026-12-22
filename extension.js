@@ -436,12 +436,10 @@ class UptimePlotIndicator extends PanelMenu.Button {
     }
 
     _updatePanelLabel() {
-        const {rawByDay, sleepByDay} = this._computeDayMaps();
+        const {rawByDay} = this._computeDayMaps();
         const todayKey = dateKey(new Date());
         const totalMs = rawByDay.get(todayKey) ?? 0;
-        const sleepMs = Math.min(totalMs, sleepByDay.get(todayKey) ?? 0);
-        const awakeMs = Math.max(0, totalMs - sleepMs);
-        this._panelLabel.text = formatPanelDuration(awakeMs);
+        this._panelLabel.text = formatPanelDuration(totalMs);
     }
 
     _shiftWeek(deltaWeeks) {

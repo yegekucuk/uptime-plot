@@ -1,10 +1,10 @@
 # Uptime Plot
 
-Minimal GNOME Shell 46 extension that displays today's awake time in the top bar and a weekly stacked bar chart (awake vs. sleep) parsed directly from `journalctl`.
+Minimal GNOME Shell 46 extension that displays today's total uptime (awake + sleep) in the top bar and a weekly stacked bar chart (awake vs. sleep) parsed directly from `journalctl`.
 
 ## Features
 
-- Shows today's awake time since midnight in the top panel.
+- Shows today's total uptime (awake + sleep) since midnight in the top panel.
 - Weekly stacked bar plot (Mon-Sun): blue for awake time, green for sleep time.
 - Navigate back through all weeks available in `journalctl`.
 - Adapts to the active GNOME light or dark theme.
